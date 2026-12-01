@@ -1,1 +1,53 @@
 @import "tailwindcss";
+
+/* FILM TABLET HERO LAYOUT */
+@media (min-width: 768px) and (max-width: 1279px) {
+
+  #film-home {
+    display: grid;
+    grid-template-columns:
+      minmax(0, 1.15fr)
+      minmax(0, 0.85fr);
+    column-gap: clamp(1.5rem, 4vw, 3rem);
+    row-gap: 0;
+    align-items: start;
+  }
+
+  /* La overskrift og br?dtekst plasseres separat */
+  #film-home > :first-child {
+    display: contents;
+  }
+
+  /* Tittel, introduksjon og skillelinje
+     skal bruke hele bredden */
+  #film-home > :first-child > :not(p) {
+    grid-column: 1 / -1;
+  }
+
+  #film-home h1 {
+    max-width: 100%;
+  }
+
+  /* Br?dtekst under overskriften */
+  #film-home > :first-child > p {
+    grid-column: 1;
+    grid-row: 10;
+    max-width: 100%;
+  }
+
+  /* Bilde til h?yre for br?dteksten */
+  #film-home > :last-child {
+    grid-column: 2;
+    grid-row: 10;
+    width: 100%;
+    justify-self: end;
+    align-self: start;
+    margin-top: 2rem;
+  }
+
+  #film-home > :last-child img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+}

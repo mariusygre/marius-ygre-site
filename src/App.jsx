@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+﻿import React, { useEffect, useRef, useState } from "react";
 import { BrowserRouter, Routes, Route, Link, useLocation, useParams } from "react-router-dom";
 
 const FADE_MS = 1200;
@@ -707,18 +707,18 @@ function FilmPage() {
 
           <button
             type="button"
-            onClick={() => smoothScrollToId("film-story", 1200)}
-            className="hover:text-[#1A1A1A] transition-colors duration-300"
-          >
-            Film
-          </button>
-
-          <button
-            type="button"
             onClick={() => smoothScrollToId("selected-work", 1200)}
             className="hover:text-[#1A1A1A] transition-colors duration-300"
           >
             Music
+          </button>
+
+          <button
+            type="button"
+            onClick={() => smoothScrollToId("film-story", 1200)}
+            className="hover:text-[#1A1A1A] transition-colors duration-300"
+          >
+            About
           </button>
 
           <button
@@ -749,8 +749,9 @@ function FilmPage() {
 
           <p className="mt-8 max-w-[37rem] text-[#5F665C] text-[1rem] sm:text-[1.02rem] leading-[1.85]" style={{ textWrap: "pretty" }}>
             Original music for film, documentaries and visual storytelling.
-            <br />
-            Composer-led production from first idea to polished, mix-ready sound.
+            <span className="block mt-3">
+              Composer-led production from first idea to polished, mix-ready sound.
+            </span>
           </p>
         </div>
 
@@ -917,12 +918,17 @@ function FilmPage() {
       </section>
 
       <section id="film-story" className="mx-auto max-w-6xl px-5 sm:px-6 py-20 grid md:grid-cols-2 gap-12 md:gap-16 items-start">
-        <div className="w-full flex justify-center">
-          <img
-            src="/images/marius-ygre.jpg"
+        <div className="w-full flex justify-center md:pt-[11px]">
+          <figure className="w-full max-w-[28rem] mx-auto">
+      <img
+            src="/images/marius profile_DSF2428 copy-utsnitt3.jpg"
             alt="Marius Ygre"
-            className={`max-w-[17rem] h-auto object-contain ${IMAGE_FRAME}`}
+            className="block w-full h-auto object-contain"
           />
+      <figcaption className="mt-2 text-[0.95rem] sm:text-[1rem] leading-[1.5] text-[#71786D]">
+        Photo: Robert McPherson
+      </figcaption>
+    </figure>
         </div>
 
         <div>
@@ -1146,3 +1152,4 @@ export default function App() {
     </BrowserRouter>
   );
 }
+
