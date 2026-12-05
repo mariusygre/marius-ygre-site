@@ -921,7 +921,7 @@ function FilmPage() {
         <div className="w-full flex justify-center md:pt-[11px]">
           <figure className="w-full max-w-[28rem] mx-auto">
       <img
-            src="/images/marius profile_DSF2428 copy-utsnitt3.jpg"
+            src="/images/marius-portrett-svarthvitt2-web.jpg"
             alt="Marius Ygre"
             className="block w-full h-auto object-contain"
           />
